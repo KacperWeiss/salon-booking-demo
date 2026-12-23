@@ -15,7 +15,7 @@
   "sprintField": "customfield_10020",
   "jiraTicketDefinitionOfReady": {
     "Story": ["who / why", "acceptance criteria"],
-    "Bug": ["steps to reproduce", "expected result", "actual result"],
+    "Bug": ["steps to reproduce", "expected result", "actual result", "browser and device"],
     "Task": ["what \"done\" means"],
     "Epic": ["what \"done\" means"],
     "*": ["no unfinished \"is blocked by\" issue", "open questions in comments answered"]
