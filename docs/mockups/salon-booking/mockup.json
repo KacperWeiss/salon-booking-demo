@@ -1,0 +1,1133 @@
+{
+  "version": 1,
+  "title": "The Corner Salon: online booking",
+  "language": "en",
+  "theme": {
+    "accent": "#8a3b6b",
+    "font": "system",
+    "radius": "l"
+  },
+  "screens": [
+    {
+      "id": "salon-page",
+      "title": "Salon's page",
+      "notApplicable": {
+        "empty": "The server sends the page complete.",
+        "loading": "The server sends the page complete.",
+        "error": "The server sends the page complete."
+      },
+      "root": {
+        "type": "stack",
+        "id": "page",
+        "children": [
+          {
+            "type": "header",
+            "title": "The Corner Salon"
+          },
+          {
+            "type": "text",
+            "text": "Cuts, color and styling. Open Tuesday to Saturday, 9:00 to 18:00.",
+            "variant": "muted"
+          },
+          {
+            "type": "button",
+            "id": "book-a-visit",
+            "label": "Book a visit",
+            "variant": "primary",
+            "to": {
+              "screen": "choose-service"
+            }
+          },
+          {
+            "type": "stack",
+            "id": "services",
+            "children": [
+              {
+                "type": "card",
+                "title": "Cut",
+                "children": [
+                  {
+                    "type": "list",
+                    "items": [
+                      {
+                        "label": "Women's haircut",
+                        "meta": "1 h · €45"
+                      },
+                      {
+                        "label": "Men's haircut",
+                        "meta": "30 min · €25"
+                      },
+                      {
+                        "label": "Children's haircut",
+                        "meta": "30 min · €18"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "card",
+                "title": "Color",
+                "children": [
+                  {
+                    "type": "list",
+                    "items": [
+                      {
+                        "label": "Full color",
+                        "meta": "2 h · €85"
+                      },
+                      {
+                        "label": "Highlights",
+                        "meta": "2 h 30 min · €110"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "card",
+                "title": "Styling",
+                "children": [
+                  {
+                    "type": "list",
+                    "items": [
+                      {
+                        "label": "Blow-dry and styling",
+                        "meta": "45 min · €30"
+                      },
+                      {
+                        "label": "Wedding hairstyle",
+                        "meta": "1 h 30 min · €95"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "states": [
+        {
+          "id": "default",
+          "kind": "default",
+          "title": "Services, times and prices"
+        }
+      ]
+    },
+    {
+      "id": "choose-service",
+      "title": "Choose a service",
+      "data": true,
+      "root": {
+        "type": "stack",
+        "id": "page",
+        "children": [
+          {
+            "type": "header",
+            "title": "The Corner Salon"
+          },
+          {
+            "type": "button",
+            "label": "Back",
+            "variant": "link",
+            "to": {
+              "screen": "salon-page"
+            }
+          },
+          {
+            "type": "text",
+            "text": "Cuts, color and styling. Open Tuesday to Saturday, 9:00 to 18:00.",
+            "variant": "muted"
+          },
+          {
+            "type": "text",
+            "text": "Step 1 of 5: Service",
+            "variant": "small"
+          },
+          {
+            "type": "heading",
+            "text": "Choose a service",
+            "level": 1
+          },
+          {
+            "type": "stack",
+            "id": "services",
+            "children": [
+              {
+                "type": "card",
+                "title": "Cut",
+                "children": [
+                  {
+                    "type": "list",
+                    "items": [
+                      {
+                        "label": "Women's haircut",
+                        "meta": "1 h · €45",
+                        "to": {
+                          "screen": "choose-hairdresser"
+                        }
+                      },
+                      {
+                        "label": "Men's haircut",
+                        "meta": "30 min · €25",
+                        "to": {
+                          "screen": "choose-hairdresser"
+                        }
+                      },
+                      {
+                        "label": "Children's haircut",
+                        "meta": "30 min · €18",
+                        "to": {
+                          "screen": "choose-hairdresser"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "card",
+                "title": "Color",
+                "children": [
+                  {
+                    "type": "list",
+                    "items": [
+                      {
+                        "label": "Full color",
+                        "meta": "2 h · €85",
+                        "to": {
+                          "screen": "choose-hairdresser"
+                        }
+                      },
+                      {
+                        "label": "Highlights",
+                        "meta": "2 h 30 min · €110",
+                        "to": {
+                          "screen": "choose-hairdresser"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "card",
+                "title": "Styling",
+                "children": [
+                  {
+                    "type": "list",
+                    "items": [
+                      {
+                        "label": "Blow-dry and styling",
+                        "meta": "45 min · €30",
+                        "to": {
+                          "screen": "choose-hairdresser"
+                        }
+                      },
+                      {
+                        "label": "Wedding hairstyle",
+                        "meta": "1 h 30 min · €95",
+                        "to": {
+                          "screen": "choose-hairdresser"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "states": [
+        {
+          "id": "default",
+          "kind": "default",
+          "title": "Services listed"
+        },
+        {
+          "id": "empty",
+          "kind": "empty",
+          "title": "No services to book",
+          "replace": {
+            "services": {
+              "type": "empty",
+              "id": "services",
+              "title": "No services to book right now",
+              "text": "Please call the salon on +48 000 000 000.",
+              "action": "Check again",
+              "to": {
+                "screen": "choose-service"
+              }
+            }
+          }
+        },
+        {
+          "id": "loading",
+          "kind": "loading",
+          "replace": {
+            "services": {
+              "type": "loading",
+              "id": "services",
+              "variant": "skeleton",
+              "lines": 8
+            }
+          }
+        },
+        {
+          "id": "error",
+          "kind": "error",
+          "replace": {
+            "services": {
+              "type": "error",
+              "id": "services",
+              "title": "Something went wrong",
+              "text": "The services could not be loaded.",
+              "action": "Try again",
+              "to": {
+                "screen": "choose-service"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "choose-hairdresser",
+      "title": "Choose a hairdresser",
+      "data": true,
+      "root": {
+        "type": "stack",
+        "id": "page",
+        "children": [
+          {
+            "type": "header",
+            "title": "The Corner Salon"
+          },
+          {
+            "type": "button",
+            "label": "Back",
+            "variant": "link",
+            "to": {
+              "screen": "choose-service"
+            }
+          },
+          {
+            "type": "text",
+            "text": "Step 2 of 5: Hairdresser",
+            "variant": "small"
+          },
+          {
+            "type": "heading",
+            "text": "Choose a hairdresser",
+            "level": 1
+          },
+          {
+            "type": "text",
+            "text": "Women's haircut · 1 h · €45",
+            "variant": "muted"
+          },
+          {
+            "type": "card",
+            "id": "people",
+            "children": [
+              {
+                "type": "list",
+                "items": [
+                  {
+                    "label": "Any hairdresser",
+                    "meta": "We choose someone who is free",
+                    "to": {
+                      "screen": "choose-time"
+                    }
+                  },
+                  {
+                    "label": "Anna",
+                    "meta": "Best at: women's haircuts, styling and wedding hairstyles",
+                    "to": {
+                      "screen": "choose-time"
+                    }
+                  },
+                  {
+                    "label": "Marta",
+                    "meta": "Best at: color and highlights",
+                    "to": {
+                      "screen": "choose-time"
+                    }
+                  },
+                  {
+                    "label": "Tom",
+                    "meta": "Best at: men's and children's haircuts",
+                    "to": {
+                      "screen": "choose-time"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "states": [
+        {
+          "id": "default",
+          "kind": "default",
+          "title": "Hairdressers listed"
+        },
+        {
+          "id": "empty",
+          "kind": "empty",
+          "title": "Nobody does this service now",
+          "replace": {
+            "people": {
+              "type": "empty",
+              "id": "people",
+              "title": "Nobody does this service at the moment",
+              "text": "Pick another service or call the salon on +48 000 000 000.",
+              "action": "Choose another service",
+              "to": {
+                "screen": "choose-service"
+              }
+            }
+          }
+        },
+        {
+          "id": "loading",
+          "kind": "loading",
+          "replace": {
+            "people": {
+              "type": "loading",
+              "id": "people",
+              "variant": "skeleton",
+              "lines": 4
+            }
+          }
+        },
+        {
+          "id": "error",
+          "kind": "error",
+          "replace": {
+            "people": {
+              "type": "error",
+              "id": "people",
+              "title": "Something went wrong",
+              "text": "The hairdressers could not be loaded.",
+              "action": "Try again",
+              "to": {
+                "screen": "choose-hairdresser"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "choose-time",
+      "title": "Choose a time",
+      "data": true,
+      "root": {
+        "type": "stack",
+        "id": "page",
+        "children": [
+          {
+            "type": "header",
+            "title": "The Corner Salon"
+          },
+          {
+            "type": "button",
+            "label": "Back",
+            "variant": "link",
+            "to": {
+              "screen": "choose-hairdresser"
+            }
+          },
+          {
+            "type": "text",
+            "text": "Step 3 of 5: Time",
+            "variant": "small"
+          },
+          {
+            "type": "heading",
+            "text": "Choose a time",
+            "level": 1
+          },
+          {
+            "type": "text",
+            "text": "Women's haircut · 1 h · €45 · with Anna",
+            "variant": "muted"
+          },
+          {
+            "type": "stack",
+            "id": "week",
+            "style": {
+              "gap": "s",
+              "direction": "row",
+              "wrap": true,
+              "justify": "between",
+              "alignItems": "center"
+            },
+            "children": [
+              {
+                "type": "button",
+                "label": "Previous week",
+                "variant": "secondary",
+                "to": {
+                  "screen": "choose-time"
+                }
+              },
+              {
+                "type": "text",
+                "text": "12 to 16 January 2027"
+              },
+              {
+                "type": "button",
+                "label": "Next week",
+                "variant": "secondary",
+                "to": {
+                  "screen": "choose-time"
+                }
+              }
+            ]
+          },
+          {
+            "type": "tabs",
+            "items": [
+              {
+                "label": "Tue 12"
+              },
+              {
+                "label": "Wed 13"
+              },
+              {
+                "label": "Thu 14"
+              },
+              {
+                "label": "Fri 15"
+              },
+              {
+                "label": "Sat 16"
+              }
+            ],
+            "active": 2
+          },
+          {
+            "type": "card",
+            "id": "times",
+            "title": "Thursday 14 January 2027",
+            "children": [
+              {
+                "type": "text",
+                "text": "Only free times are shown.",
+                "variant": "small"
+              },
+              {
+                "type": "stack",
+                "style": {
+                  "gap": "s",
+                  "direction": "row",
+                  "wrap": true
+                },
+                "children": [
+                  {
+                    "type": "button",
+                    "label": "9:00",
+                    "variant": "secondary"
+                  },
+                  {
+                    "type": "button",
+                    "label": "10:30",
+                    "variant": "primary"
+                  },
+                  {
+                    "type": "button",
+                    "label": "11:30",
+                    "variant": "secondary"
+                  },
+                  {
+                    "type": "button",
+                    "label": "13:00",
+                    "variant": "secondary"
+                  },
+                  {
+                    "type": "button",
+                    "label": "14:30",
+                    "variant": "secondary"
+                  },
+                  {
+                    "type": "button",
+                    "label": "16:00",
+                    "variant": "secondary"
+                  },
+                  {
+                    "type": "button",
+                    "label": "17:00",
+                    "variant": "secondary"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "Your visit: 10:30 to 11:30"
+              },
+              {
+                "type": "button",
+                "label": "Continue",
+                "to": {
+                  "screen": "your-details"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "states": [
+        {
+          "id": "default",
+          "kind": "default",
+          "title": "10:30 picked"
+        },
+        {
+          "id": "empty",
+          "kind": "empty",
+          "title": "No free times that day",
+          "replace": {
+            "times": {
+              "type": "empty",
+              "id": "times",
+              "title": "No free times on Thursday 14 January",
+              "text": "Try another day.",
+              "action": "Choose another day",
+              "to": {
+                "screen": "choose-time"
+              }
+            }
+          }
+        },
+        {
+          "id": "loading",
+          "kind": "loading",
+          "replace": {
+            "times": {
+              "type": "loading",
+              "id": "times",
+              "variant": "skeleton",
+              "lines": 5
+            }
+          }
+        },
+        {
+          "id": "error",
+          "kind": "error",
+          "replace": {
+            "times": {
+              "type": "error",
+              "id": "times",
+              "title": "Something went wrong",
+              "text": "The free times could not be loaded.",
+              "action": "Try again",
+              "to": {
+                "screen": "choose-time"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "your-details",
+      "title": "Your details",
+      "root": {
+        "type": "stack",
+        "id": "page",
+        "children": [
+          {
+            "type": "header",
+            "title": "The Corner Salon"
+          },
+          {
+            "type": "button",
+            "label": "Back",
+            "variant": "link",
+            "to": {
+              "screen": "choose-time"
+            }
+          },
+          {
+            "type": "text",
+            "text": "Step 4 of 5: Details",
+            "variant": "small"
+          },
+          {
+            "type": "heading",
+            "text": "Your details",
+            "level": 1
+          },
+          {
+            "type": "card",
+            "title": "Your visit",
+            "children": [
+              {
+                "type": "text",
+                "text": "Women's haircut · 1 h · €45\nWith Anna\nThursday 14 January 2027, 10:30 to 11:30"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "id": "details-form",
+            "children": [
+              {
+                "type": "input",
+                "id": "name",
+                "label": "Name",
+                "value": "Emma Example",
+                "required": true
+              },
+              {
+                "type": "input",
+                "id": "phone",
+                "label": "Phone number",
+                "value": "+48 600 000 000",
+                "required": true
+              },
+              {
+                "type": "text",
+                "id": "privacy",
+                "text": "We use your name and phone number only for this visit and delete them 30 days after it.",
+                "variant": "small"
+              },
+              {
+                "type": "button",
+                "id": "book",
+                "label": "Book visit",
+                "to": {
+                  "screen": "booking-confirmed"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "states": [
+        {
+          "id": "default",
+          "kind": "default",
+          "title": "Details filled in"
+        },
+        {
+          "id": "invalid",
+          "kind": "custom",
+          "title": "Missing or wrong details",
+          "replace": {
+            "name": {
+              "type": "input",
+              "id": "name",
+              "label": "Name",
+              "required": true,
+              "error": "Enter your name."
+            },
+            "phone": {
+              "type": "input",
+              "id": "phone",
+              "label": "Phone number",
+              "value": "600",
+              "required": true,
+              "error": "Enter a full phone number, like +48 600 000 000."
+            }
+          }
+        },
+        {
+          "id": "time-taken",
+          "kind": "custom",
+          "title": "Time just taken",
+          "replace": {
+            "details-form": {
+              "type": "card",
+              "id": "details-form",
+              "children": [
+                {
+                  "type": "alert",
+                  "text": "Sorry, 10:30 on Thursday 14 January was just taken.",
+                  "tone": "warning"
+                },
+                {
+                  "type": "button",
+                  "label": "Choose another time",
+                  "to": {
+                    "screen": "choose-time"
+                  }
+                },
+                {
+                  "type": "input",
+                  "id": "name",
+                  "label": "Name",
+                  "value": "Emma Example",
+                  "required": true
+                },
+                {
+                  "type": "input",
+                  "id": "phone",
+                  "label": "Phone number",
+                  "value": "+48 600 000 000",
+                  "required": true
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "saving",
+          "kind": "custom",
+          "title": "Saving the booking",
+          "replace": {
+            "book": {
+              "type": "button",
+              "id": "book",
+              "label": "Booking...",
+              "disabled": true
+            }
+          }
+        },
+        {
+          "id": "failed",
+          "kind": "custom",
+          "title": "Booking failed",
+          "replace": {
+            "details-form": {
+              "type": "card",
+              "id": "details-form",
+              "children": [
+                {
+                  "type": "alert",
+                  "text": "Something went wrong. Your visit is not booked. Please try again.",
+                  "tone": "danger"
+                },
+                {
+                  "type": "input",
+                  "id": "name",
+                  "label": "Name",
+                  "value": "Emma Example",
+                  "required": true
+                },
+                {
+                  "type": "input",
+                  "id": "phone",
+                  "label": "Phone number",
+                  "value": "+48 600 000 000",
+                  "required": true
+                },
+                {
+                  "type": "text",
+                  "id": "privacy",
+                  "text": "We use your name and phone number only for this visit and delete them 30 days after it.",
+                  "variant": "small"
+                },
+                {
+                  "type": "button",
+                  "id": "book",
+                  "label": "Try again",
+                  "to": {
+                    "screen": "booking-confirmed"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "booking-confirmed",
+      "title": "Booking confirmed",
+      "root": {
+        "type": "stack",
+        "id": "page",
+        "children": [
+          {
+            "type": "header",
+            "title": "The Corner Salon"
+          },
+          {
+            "type": "text",
+            "text": "Step 5 of 5: Confirmation",
+            "variant": "small"
+          },
+          {
+            "type": "heading",
+            "text": "Booking confirmed",
+            "level": 1
+          },
+          {
+            "type": "alert",
+            "text": "Your visit is booked, Emma.",
+            "tone": "success"
+          },
+          {
+            "type": "card",
+            "title": "Your visit",
+            "children": [
+              {
+                "type": "text",
+                "text": "Service: Women's haircut (1 h)\nHairdresser: Anna\nDate: Thursday 14 January 2027\nTime: 10:30 to 11:30\nPrice: €45"
+              },
+              {
+                "type": "text",
+                "text": "You can cancel online up to 24 hours before the visit. Later, please call the salon on +48 000 000 000.",
+                "variant": "muted"
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "id": "booking-link",
+            "title": "Your booking link",
+            "children": [
+              {
+                "type": "text",
+                "text": "https://salon.example/booking/k7Qm2xV9...",
+                "variant": "code"
+              },
+              {
+                "type": "button",
+                "label": "Copy link",
+                "variant": "secondary"
+              },
+              {
+                "type": "text",
+                "text": "Save this link. You need it to see or cancel your booking.",
+                "variant": "muted"
+              }
+            ]
+          },
+          {
+            "type": "button",
+            "label": "View or cancel your booking",
+            "to": {
+              "screen": "your-booking"
+            }
+          }
+        ]
+      },
+      "states": [
+        {
+          "id": "default",
+          "kind": "default",
+          "title": "Confirmation"
+        }
+      ]
+    },
+    {
+      "id": "your-booking",
+      "title": "Your booking",
+      "data": true,
+      "root": {
+        "type": "stack",
+        "id": "page",
+        "children": [
+          {
+            "type": "header",
+            "title": "The Corner Salon"
+          },
+          {
+            "type": "heading",
+            "text": "Your booking",
+            "level": 1
+          },
+          {
+            "type": "stack",
+            "id": "booking",
+            "children": [
+              {
+                "type": "card",
+                "title": "Women's haircut",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "With Anna\nThursday 14 January 2027, 10:30 to 11:30\n1 h · €45\nName: Emma Example\nPhone: +48 600 000 000"
+                  }
+                ]
+              },
+              {
+                "type": "stack",
+                "id": "actions",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "You can cancel online up to 24 hours before the visit.",
+                    "variant": "muted"
+                  },
+                  {
+                    "type": "button",
+                    "label": "Cancel booking",
+                    "variant": "danger",
+                    "to": {
+                      "screen": "your-booking",
+                      "state": "confirm-cancel"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "states": [
+        {
+          "id": "default",
+          "kind": "default",
+          "title": "Visit details"
+        },
+        {
+          "id": "confirm-cancel",
+          "kind": "custom",
+          "title": "Confirm cancelling",
+          "replace": {
+            "actions": {
+              "type": "modal",
+              "id": "actions",
+              "title": "Cancel this booking?",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Women's haircut with Anna, Thursday 14 January 2027, 10:30."
+                },
+                {
+                  "type": "button",
+                  "label": "Yes, cancel booking",
+                  "variant": "danger",
+                  "to": {
+                    "screen": "your-booking",
+                    "state": "cancelled"
+                  }
+                },
+                {
+                  "type": "button",
+                  "label": "Keep booking",
+                  "variant": "secondary",
+                  "to": {
+                    "screen": "your-booking"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "cancelled",
+          "kind": "custom",
+          "title": "Cancelled",
+          "replace": {
+            "booking": {
+              "type": "stack",
+              "id": "booking",
+              "children": [
+                {
+                  "type": "alert",
+                  "text": "Your booking is cancelled.",
+                  "tone": "success"
+                },
+                {
+                  "type": "text",
+                  "text": "Women's haircut with Anna, Thursday 14 January 2027, 10:30.",
+                  "variant": "muted"
+                },
+                {
+                  "type": "button",
+                  "label": "Book a new visit",
+                  "to": {
+                    "screen": "choose-service"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "too-late",
+          "kind": "custom",
+          "title": "Too late to cancel",
+          "replace": {
+            "actions": {
+              "type": "alert",
+              "id": "actions",
+              "text": "Less than 24 hours are left, so you cannot cancel online. Please call the salon on +48 000 000 000.",
+              "tone": "warning"
+            }
+          }
+        },
+        {
+          "id": "empty",
+          "kind": "empty",
+          "title": "Booking not found",
+          "replace": {
+            "booking": {
+              "type": "empty",
+              "id": "booking",
+              "title": "Booking not found",
+              "text": "Check the link in your confirmation or call the salon on +48 000 000 000.",
+              "action": "Book a new visit",
+              "to": {
+                "screen": "choose-service"
+              }
+            }
+          }
+        },
+        {
+          "id": "loading",
+          "kind": "loading",
+          "replace": {
+            "booking": {
+              "type": "loading",
+              "id": "booking",
+              "variant": "skeleton",
+              "lines": 5
+            }
+          }
+        },
+        {
+          "id": "error",
+          "kind": "error",
+          "replace": {
+            "booking": {
+              "type": "error",
+              "id": "booking",
+              "title": "Something went wrong",
+              "text": "Your booking could not be loaded.",
+              "action": "Try again",
+              "to": {
+                "screen": "your-booking"
+              }
+            }
+          }
+        },
+        {
+          "id": "cancel-failed",
+          "kind": "custom",
+          "title": "Cancelling failed",
+          "replace": {
+            "actions": {
+              "type": "stack",
+              "id": "actions",
+              "children": [
+                {
+                  "type": "alert",
+                  "text": "Something went wrong. Your booking is not cancelled. Please try again.",
+                  "tone": "danger"
+                },
+                {
+                  "type": "button",
+                  "label": "Try again",
+                  "to": {
+                    "screen": "your-booking",
+                    "state": "confirm-cancel"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
