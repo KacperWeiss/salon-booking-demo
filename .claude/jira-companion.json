@@ -1,4 +1,5 @@
 {
+  "jiraDeployment": "cloud",
   "projectKey": "SB",
   "boardId": 2,
   "statuses": {
