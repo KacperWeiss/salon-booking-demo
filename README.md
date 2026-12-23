@@ -16,7 +16,11 @@ npm test      # node:test, Node.js 22+
 | Path | What it holds |
 | --- | --- |
 | `data/services.json` | the services: name, category, minutes, price in euros |
+| `data/hairdressers.json` | the hairdressers, in the salon's order: name, best at, service ids |
+| `data/salon.json` | the salon's phone and opening hours |
 | `src/services.mjs` | reading and grouping the services |
+| `src/hairdressers.mjs` | reading the hairdressers |
+| `src/salon.mjs` | reading the phone and opening hours |
 | `src/page.mjs` | the HTML of the page |
 | `src/server.mjs` | the web server: `/` and `GET /api/services` |
 | `test/` | the tests |
