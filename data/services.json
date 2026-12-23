@@ -1,0 +1,9 @@
+[
+  { "id": "womens-cut", "name": "Women's haircut", "category": "Cut", "minutes": 60, "price": 45 },
+  { "id": "mens-cut", "name": "Men's haircut", "category": "Cut", "minutes": 30, "price": 25 },
+  { "id": "kids-cut", "name": "Children's haircut", "category": "Cut", "minutes": 30, "price": 18 },
+  { "id": "full-color", "name": "Full color", "category": "Color", "minutes": 120, "price": 85 },
+  { "id": "highlights", "name": "Highlights", "category": "Color", "minutes": 150, "price": 110 },
+  { "id": "blow-dry", "name": "Blow-dry and styling", "category": "Styling", "minutes": 45, "price": 30 },
+  { "id": "wedding", "name": "Wedding hairstyle", "category": "Styling", "minutes": 90, "price": 95 }
+]

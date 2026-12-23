@@ -1,0 +1,12 @@
+:root { --ink: #2b2430; --soft: #6d6275; --line: #e6dfea; --accent: #8a3b6b; --paper: #fbf8fc; }
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 44rem; padding: 2.5rem 1.25rem; background: var(--paper); color: var(--ink); font: 1rem/1.5 system-ui, sans-serif; }
+h1 { margin: 0; color: var(--accent); font-size: 2.25rem; }
+h2 { margin: 2rem 0 .5rem; font-size: 1.2rem; }
+header p, footer { color: var(--soft); }
+.services { margin: 0; padding: 0; list-style: none; background: #fff; border: 1px solid var(--line); border-radius: .75rem; }
+.services li { display: grid; grid-template-columns: 1fr 6.5rem 3.5rem; gap: .75rem; padding: .75rem 1rem; }
+.services li + li { border-top: 1px solid var(--line); }
+.time { color: var(--soft); }
+.price { font-weight: 600; text-align: right; }
+footer { margin-top: 2.5rem; }

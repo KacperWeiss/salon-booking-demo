@@ -1,0 +1,13 @@
+{
+  "name": "salon-booking-demo",
+  "version": "1.0.0",
+  "description": "The web page of a small hair salon: services, times and prices.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test"
+  }
+}

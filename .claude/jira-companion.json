@@ -1,0 +1,26 @@
+{
+  "projectKey": "SB",
+  "boardId": 2,
+  "statuses": {
+    "todo": "To Do",
+    "inProgress": "In Progress",
+    "review": "In Review",
+    "done": "Done",
+    "rejected": "Rejected"
+  },
+  "blocksLinkType": "Blocks (10000)",
+  "branchPattern": "{type}/{key}-{slug}",
+  "storyPointsField": "customfield_10016",
+  "sprintField": "customfield_10020",
+  "jiraTicketDefinitionOfReady": {
+    "Story": ["who / why", "acceptance criteria"],
+    "Bug": ["steps to reproduce", "expected result", "actual result"],
+    "Task": ["what \"done\" means"],
+    "Epic": ["what \"done\" means"],
+    "*": ["no unfinished \"is blocked by\" issue", "open questions in comments answered"]
+  },
+  "confluence": {
+    "spaceKey": "SB",
+    "specParentPageId": "15859713"
+  }
+}
