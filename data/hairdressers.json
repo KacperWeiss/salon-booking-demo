@@ -1,0 +1,5 @@
+[
+  { "id": "anna", "name": "Anna", "bestAt": "wedding hairstyles", "services": ["womens-cut", "blow-dry", "wedding"] },
+  { "id": "marta", "name": "Marta", "bestAt": "color", "services": ["womens-cut", "full-color", "highlights"] },
+  { "id": "tom", "name": "Tom", "bestAt": "men's haircuts", "services": ["mens-cut", "kids-cut"] }
+]
